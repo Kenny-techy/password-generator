@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat', 'Arial';
+}
+
+body {
+  height: 100vh;
+  background-image: linear-gradient(to right, #5433FF, #20BDFF);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 400px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgb(0, 0, 0, .2);
+  padding: 25px;
+}
+
+h1 {
+  color: rgb(61, 61, 61);
+  font-size: 1.5em;
+}
+
+.password-container {
+  border: 1px solid rgb(61, 61, 61, .2);
+  height: 20px;
+  border-radius: 5px;
+  box-shadow: 0 0 2px rgb(61, 61, 61, .2);
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 15px 0;
+}
+
+.password-container input {
+  border: none;
+  font-size: 1em;
+  outline: none;
+}
+
+.bx-copy {
+  color: rgb(61, 61, 61, .8);
+  cursor: pointer;
+  transition: .2s;
+} 
+
+.bx-copy:hover {
+  opacity: .5;
+}
+
+#length {
+  outline: none;
+  font-size: 1em;
+}
+
+.option {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px;
+}
+
+#generate-btn {
+  background-image: linear-gradient(to right, #5433FF, #20BDFF);
+  color: #ffff;
+  border: none;
+  padding: 15px 20px;
+  border-radius: 5px;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: .2s;
+  box-shadow: 0 0 10px rgb(0, 0, 0, .2);
+}
+
+#generate-btn:hover {
+  transform: translateY(-1px);
+  opacity: .8;
+}
+
+#generate-btn:active {
+  transform: scale(.95);
+}
